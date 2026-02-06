@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Nested Structures and Enums - Full Practical Example/Nested Structures and Enums - Full Practical Example.vcxproj" />
+</Solution>
